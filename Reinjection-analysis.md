@@ -1,1 +1,1 @@
-Use the command `classify_reinjections`
+Use the command `qualify_reinjections`
