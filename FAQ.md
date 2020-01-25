@@ -1,10 +1,12 @@
 # FAQ
 
 ## Table of contents
-* [How does mptcpanalyzer use tshark ?](How-does-mptcpanalyzer-use-tshark)
-* [How to customize plots to look better ?](How-to-customize-plots-to-look-better)
 
-## How to check I have the correct setup ?
+* [How to troubleshoot issues ?](#How-to-troubleshoot-issues)
+* [How does mptcpanalyzer use tshark ?](#How-does-mptcpanalyzer-use-tshark)
+* [How to customize plots to look better ?](#How-to-customize-plots-to-look-better)
+
+## How to troubleshoot issues
 Start mptcpanalyzer with `$ mptcpanalyzer` and then run `checkhealth` at the prompt to check python and wireshark versions.
 
 ## Why packets ids don't match the frame.number from my pcap ?
